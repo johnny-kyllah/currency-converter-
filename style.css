@@ -1,0 +1,55 @@
+body{
+    background-attachment: fixed;
+    background-image: url("https://share.google/rhgj9GeRaWJNapx4k");
+    background-size: cover; 
+    background-color: red;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin:0;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.611);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    background-color: blur(10px);
+}
+
+.currency-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.currency-container select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.currency-container input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.exchange-rate {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
+
+select:focus, input:focus {
+    outline: none;
+    border-color: #ff0059;
+    box-shadow: 0 0 5px rgba(255, 0, 106, 0.5);
+}
